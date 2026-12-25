@@ -1,8 +1,11 @@
 # Arsalan Mustafa Malik
 
+**[View my live portfolio → arsalan-mustafa-malik.vercel.app](https://arsalan-mustafa-malik.vercel.app/)**
+
+[LinkedIn](https://www.linkedin.com/in/arsalan-mustafa-malik/) · [Portfolio repository](https://github.com/malik123arsalan/arsalan-mustafa-malik)
+
 I'm an MCA graduate building AI applications in Python. My work spans agent workflows, retrieval-augmented generation (RAG) and computer vision.
 
-[Portfolio](https://arsalan-mustafa-malik.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/arsalan-mustafa-malik/)
 
 ## Selected projects
 
